@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>网页爬虫</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="shell topbar-inner">
+      <a class="brand" href="/">
+        <span class="brand-mark" aria-hidden="true"><i></i></span>
+        网页爬虫
+      </a>
+      <a class="top-link" href="#results-title">查看结果 <span aria-hidden="true">↘</span></a>
+    </div>
+  </header>
+
+  <main class="shell">
+    <div class="workspace">
+      <section class="card settings" aria-labelledby="settings-title">
+        <h1 id="settings-title">抓取设置</h1>
+        <form>
+          <div class="search-fields">
+            <label class="sr-only" for="source">来源</label>
+            <select id="source" name="source">
+              <option value="" selected>来源</option>
+              <option value="web">网页</option>
+            </select>
+            <label class="sr-only" for="keyword">关键词</label>
+            <input id="keyword" name="keyword" type="text" placeholder="关键词">
+          </div>
+          <button type="submit" class="primary" disabled>开始抓取</button>
+        </form>
+      </section>
+
+      <section class="card results" aria-labelledby="results-title">
+        <div class="results-header">
+          <div>
+            <h2 id="results-title">抓取结果</h2>
+          </div>
+          <div class="downloads" aria-label="下载结果">
+            <a class="secondary" id="download-json" aria-disabled="true"><span aria-hidden="true">↓</span> JSON<span class="sr-only"> 下载</span></a>
+            <a class="secondary" id="download-csv" aria-disabled="true"><span aria-hidden="true">↓</span> CSV<span class="sr-only"> 下载</span></a>
+          </div>
+        </div>
+
+        <div class="empty">
+          <div class="empty-content">
+            <span class="empty-icon" aria-hidden="true"><i></i></span>
+            <p class="empty-title">还没有抓取结果</p>
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+</body>
+</html>

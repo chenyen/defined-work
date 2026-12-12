@@ -1,0 +1,6 @@
+**
+!Dockerfile
+!crawler.py
+!server.py
+!web/
+!web/**
