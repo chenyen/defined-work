@@ -54,11 +54,20 @@ button, input, select { font: inherit; }
 h1, h2 { font-size: 18px; line-height: 1.35; }
 form { margin-top: 22px; }
 .search-fields { display: grid; gap: 12px; }
+.filter-group { min-width: 0; margin: 0; padding: 0; border: 0; }
+.filter-group legend { margin-bottom: 7px; padding: 0; font-size: 13px; font-weight: 650; }
+.region-fields, .range-fields { display: grid; align-items: center; gap: 8px; }
+.region-fields { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.region-fields select { padding-inline: 5px; text-overflow: ellipsis; }
+.range-fields { grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr); }
+.range-fields span { color: var(--muted); font-size: 13px; }
+.field-error { margin-top: 6px; color: #982f28; font-size: 12px; }
 input, select { width: 100%; min-height: 43px; padding: 9px 11px; color: inherit; border: 1px solid #d8d3e6; border-radius: 8px; background: #fbfaff; font-size: 14px; }
 input::placeholder { color: #716986; opacity: 1; }
 select:has(option[value=""]:checked) { color: #716986; }
 select option { color: #24233a; }
-:is(input, select):hover { border-color: #9c8ac2; }
+select:disabled { background: #f3f1f8; opacity: 1; }
+:is(input, select):enabled:hover { border-color: #9c8ac2; }
 :is(input, select, a):focus-visible { outline: 2px solid #7870e7; outline-offset: 3px; }
 .primary { width: 100%; min-height: 43px; margin-top: 19px; border: 0; border-radius: 8px; background: #eee9fa; color: #655488; font-size: 14px; font-weight: 700; }
 

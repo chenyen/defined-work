@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>网页爬虫</title>
   <link rel="stylesheet" href="/styles.css">
+  <script src="/regions.js" defer></script>
 </head>
 <body>
   <header class="topbar">
@@ -28,6 +29,31 @@
               <option value="" selected>来源</option>
               <option value="web">网页</option>
             </select>
+
+            <fieldset class="filter-group">
+              <legend>区域选择</legend>
+              <div class="region-fields">
+                <label class="sr-only" for="province">省级地区</label>
+                <select id="province" name="province" disabled><option value="">省份</option></select>
+                <label class="sr-only" for="city">地级地区</label>
+                <select id="city" name="city" disabled><option value="">城市</option></select>
+                <label class="sr-only" for="county">区县</label>
+                <select id="county" name="county" disabled><option value="">区县</option></select>
+              </div>
+              <p class="field-error" id="region-error" role="status" hidden></p>
+            </fieldset>
+
+            <fieldset class="filter-group">
+              <legend>范围值</legend>
+              <div class="range-fields">
+                <label class="sr-only" for="range-start">起始值</label>
+                <input id="range-start" name="range_start" type="number" step="any" placeholder="起始值">
+                <span aria-hidden="true">至</span>
+                <label class="sr-only" for="range-end">结束值</label>
+                <input id="range-end" name="range_end" type="number" step="any" placeholder="结束值">
+              </div>
+            </fieldset>
+
             <label class="sr-only" for="keyword">关键词</label>
             <input id="keyword" name="keyword" type="text" placeholder="关键词">
           </div>

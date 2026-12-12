@@ -10,7 +10,9 @@
 docker compose up --build -d
 ```
 
-打开 `http://127.0.0.1:8080/` 查看前台设计。抓取设置包含「来源」和「关键词」，搜索功能待接入。当前可通过下方的命令行方式按网址抓取网页。服务默认通过本机回环地址访问。
+打开 `http://127.0.0.1:8080/` 查看前台设计。抓取设置包含来源、省市区县联动选择、范围值和关键词。搜索功能待接入。当前可通过下方的命令行方式按网址抓取网页。服务默认通过本机回环地址访问。
+
+区域选择使用 [cn-division](https://github.com/kk-418/cn-division/tree/88f2021ea21769bdb95d93699d8a625fcd9165ef) 的 2026 版数据快照，随项目分发。许可见 [regions-LICENSE.txt](web/regions-LICENSE.txt)。
 
 使用 `docker compose down` 停止服务。机器没有 Docker 时，可在项目目录用 Python 3.13 启动同一个网页界面。
 

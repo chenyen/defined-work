@@ -17,6 +17,8 @@ WEB_ROOT = Path(__file__).resolve().with_name("web")
 ASSETS = {
     "/": ("index.html", "text/html; charset=utf-8"),
     "/styles.css": ("styles.css", "text/css; charset=utf-8"),
+    "/regions.js": ("regions.js", "text/javascript; charset=utf-8"),
+    "/regions.json": ("regions.json", "application/json; charset=utf-8"),
 }
 RESULT_ROUTE = re.compile(r"/api/results/([a-f0-9]{32})\.(json|csv)")
 LOCAL_HOST = re.compile(r"(?:localhost|127\.0\.0\.1)(?::[0-9]{1,5})?")
